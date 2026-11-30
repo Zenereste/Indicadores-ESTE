@@ -1,11 +1,11 @@
 {
  "dia": "2026-11-30",
- "generado": "2026-11-30T12:37+01:00",
+ "generado": "2026-11-30T13:02+01:00",
  "cuadros": [
   {
    "id": "cierre",
    "titulo": "Cierre diario",
-   "datos_hasta": "30/11/2026 12:32",
+   "datos_hasta": "30/11/2026 13:01",
    "estado": {
     "tipo": "ok",
     "texto": "Al día"
@@ -68,7 +68,7 @@
   {
    "id": "confirmacion",
    "titulo": "Confirmación de órdenes",
-   "datos_hasta": "órdenes del 30/11/2026 · envío 13:30",
+   "datos_hasta": "órdenes del 01/12/2026 · envío 12:58",
    "estado": {
     "tipo": "ok",
     "texto": "Al día"
