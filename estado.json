@@ -5,7 +5,7 @@
   {
    "id": "cierre",
    "titulo": "Cierre diario",
-   "datos_hasta": "01/12/2026 15:31",
+   "datos_hasta": "01/12/2026 15:59",
    "estado": {
     "tipo": "ok",
     "texto": "Al día"
