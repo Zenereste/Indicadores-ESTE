@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-02",
- "generado": "2026-12-02T08:38+01:00",
+ "generado": "2026-12-02T09:00+01:00",
  "cuadros": [
   {
    "id": "cierre",
@@ -77,7 +77,7 @@
   {
    "id": "accesos",
    "titulo": "Accesos a la web",
-   "datos_hasta": "01/12/2026",
+   "datos_hasta": "02/12/2026",
    "estado": {
     "tipo": "ok",
     "texto": "Solo lo ves tú"
