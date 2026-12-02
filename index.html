@@ -137,15 +137,15 @@
     return r.json();
   }
   async function aceptar(res) {
-    yo = { usuario: res.usuario, nombre: res.nombre, admin: !!res.admin };
+    yo = { usuario: res.usuario, nombre: res.nombre, admin: !!res.admin, permisos: res.permisos || [] };
     llaves = await Promise.all(res.llaves.map((k) => importar(deB64(k))));
     manifiesto = await abrir('manifiesto.bin');
-    try { almacen().setItem(LLAVES, JSON.stringify({ usuario: res.usuario, nombre: res.nombre, admin: !!res.admin, llaves: res.llaves })); } catch (e) { /* sin almacenamiento */ }
+    try { almacen().setItem(LLAVES, JSON.stringify({ usuario: res.usuario, nombre: res.nombre, admin: !!res.admin, permisos: res.permisos || [], llaves: res.llaves })); } catch (e) { /* sin almacenamiento */ }
   }
   // Comprobación por detrás: si te han quitado el acceso (o la sesión ha caducado), fuera.
   function comprobar(t) {
     api({ web: 'sesion', token: t }).then((res) => {
-      if (res.ok) { aceptar(res).catch(() => {}); return; }
+      if (res.ok) { aceptar(res).then(() => { if (!$('menu').hidden) verMenu(); }).catch(() => {}); return; }   // permisos nuevos: se ven al momento
       if (res.salir) { olvidar(); llaves = []; manifiesto = null; yo = null; location.hash = ''; verLogin(); $('error').textContent = res.error || ''; }
     }).catch(() => { /* sin conexión: se sigue con lo que hay */ });
   }
@@ -155,7 +155,7 @@
     try {                                            // al momento, con las llaves de la última visita
       const g = JSON.parse(almacen().getItem(LLAVES) || 'null');
       if (g && g.llaves) {
-        yo = { usuario: g.usuario, nombre: g.nombre, admin: !!g.admin };
+        yo = { usuario: g.usuario, nombre: g.nombre, admin: !!g.admin, permisos: g.permisos || [] };
         llaves = await Promise.all(g.llaves.map((k) => importar(deB64(k))));
         manifiesto = await abrir('manifiesto.bin');
         comprobar(t);
@@ -198,7 +198,9 @@
     $('volver').hidden = true; $('salir').hidden = true; $('titulo').textContent = 'Cuadros de mando';
     setTimeout(() => (LOGIN && !$('usuario').value ? $('usuario') : $('clave')).focus(), 50);
   }
-  const visibles = () => manifiesto.cuadros.filter((c) => !c.solo_admin || (yo && yo.admin) || !LOGIN);
+  // solo_admin: solo el administrador · permiso (02/12/2026): el administrador y quien tenga ese permiso (nube/permisos_cuadros.json)
+  const visibles = () => manifiesto.cuadros.filter((c) => !LOGIN || ((!c.solo_admin || (yo && yo.admin)) &&
+    (!c.permiso || (yo && (yo.admin || (yo.permisos || []).includes(c.permiso))))));
   function verMenu() {
     $('login').hidden = true; $('menu').hidden = false; $('visor').hidden = true;
     $('volver').hidden = true; $('salir').hidden = false; $('titulo').textContent = 'Cuadros de mando';
