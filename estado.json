@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-02",
- "generado": "2026-12-02T13:37+01:00",
+ "generado": "2026-12-02T13:53+01:00",
  "cuadros": [
   {
    "id": "cierre",
@@ -69,6 +69,15 @@
    "id": "confirmacion",
    "titulo": "Confirmación de órdenes",
    "datos_hasta": "órdenes del 01/12/2026 · envío 08:34",
+   "estado": {
+    "tipo": "ok",
+    "texto": "Al día"
+   }
+  },
+  {
+   "id": "produccion",
+   "titulo": "Producción y Personal",
+   "datos_hasta": "01/12/2026",
    "estado": {
     "tipo": "ok",
     "texto": "Al día"
