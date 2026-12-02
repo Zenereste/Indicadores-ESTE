@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-02",
- "generado": "2026-12-02T15:34+01:00",
+ "generado": "2026-12-02T15:36+01:00",
  "cuadros": [
   {
    "id": "cierre",
@@ -78,6 +78,15 @@
    "id": "produccion",
    "titulo": "Producción y Personal",
    "datos_hasta": "01/12/2026",
+   "estado": {
+    "tipo": "ok",
+    "texto": "Al día"
+   }
+  },
+  {
+   "id": "asistencia",
+   "titulo": "Asistencia",
+   "datos_hasta": "02/12/2026",
    "estado": {
     "tipo": "ok",
     "texto": "Al día"
