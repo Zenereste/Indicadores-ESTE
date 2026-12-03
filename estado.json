@@ -1,14 +1,14 @@
 {
- "dia": "2026-12-02",
- "generado": "2026-12-02T19:42+01:00",
+ "dia": "2026-12-03",
+ "generado": "2026-12-03T08:22+01:00",
  "cuadros": [
   {
    "id": "cierre",
    "titulo": "Cierre diario",
-   "datos_hasta": "02/12/2026 19:41",
+   "datos_hasta": "hoy aún sin descarga de ZIM",
    "estado": {
-    "tipo": "ok",
-    "texto": "Al día"
+    "tipo": "sin",
+    "texto": "Sin datos"
    }
   },
   {
@@ -16,8 +16,8 @@
    "titulo": "Cierre acumulado",
    "datos_hasta": "01/12/2026",
    "estado": {
-    "tipo": "ok",
-    "texto": "Al día"
+    "tipo": "aviso",
+    "texto": "Sin datos nuevos desde hace 2 días"
    }
   },
   {
@@ -25,14 +25,14 @@
    "titulo": "Deepomatic",
    "datos_hasta": "01/12/2026",
    "estado": {
-    "tipo": "ok",
-    "texto": "Al día"
+    "tipo": "aviso",
+    "texto": "Sin datos nuevos desde hace 2 días"
    }
   },
   {
    "id": "sin-quitar",
    "titulo": "Acometidas y equipos sin quitar en ZIM",
-   "datos_hasta": "01/12/2026",
+   "datos_hasta": "02/12/2026",
    "estado": {
     "tipo": "ok",
     "texto": "Al día"
@@ -43,8 +43,8 @@
    "titulo": "Puntos y desplazamientos por técnico",
    "datos_hasta": "01/12/2026",
    "estado": {
-    "tipo": "ok",
-    "texto": "Al día"
+    "tipo": "aviso",
+    "texto": "Sin datos nuevos desde hace 2 días"
    }
   },
   {
@@ -70,8 +70,8 @@
    "titulo": "Confirmación de órdenes",
    "datos_hasta": "órdenes del 01/12/2026 · envío 08:34",
    "estado": {
-    "tipo": "ok",
-    "texto": "Al día"
+    "tipo": "aviso",
+    "texto": "Sin envíos desde las órdenes del 01/12/2026"
    }
   },
   {
@@ -79,8 +79,8 @@
    "titulo": "Producción y Personal",
    "datos_hasta": "01/12/2026",
    "estado": {
-    "tipo": "ok",
-    "texto": "Al día"
+    "tipo": "aviso",
+    "texto": "Sin datos nuevos desde hace 2 días"
    }
   },
   {
