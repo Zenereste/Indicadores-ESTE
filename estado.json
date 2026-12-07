@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-07",
- "generado": "2026-12-07T08:49+01:00",
+ "generado": "2026-12-07T08:59+01:00",
  "cuadros": [
   {
    "id": "cierre",
@@ -32,10 +32,10 @@
   {
    "id": "sin-quitar",
    "titulo": "Acometidas y equipos sin quitar en ZIM",
-   "datos_hasta": "03/12/2026",
+   "datos_hasta": "05/12/2026",
    "estado": {
-    "tipo": "aviso",
-    "texto": "Sin datos nuevos desde hace 4 días"
+    "tipo": "ok",
+    "texto": "Al día"
    }
   },
   {
@@ -95,7 +95,7 @@
   {
    "id": "accesos",
    "titulo": "Accesos a la web",
-   "datos_hasta": "06/12/2026",
+   "datos_hasta": "07/12/2026",
    "estado": {
     "tipo": "ok",
     "texto": "Solo lo ves tú"
