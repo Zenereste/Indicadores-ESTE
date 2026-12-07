@@ -1,11 +1,11 @@
 {
  "dia": "2026-12-07",
- "generado": "2026-12-07T12:44+01:00",
+ "generado": "2026-12-07T14:29+01:00",
  "cuadros": [
   {
    "id": "cierre",
    "titulo": "Cierre diario",
-   "datos_hasta": "07/12/2026 12:43",
+   "datos_hasta": "07/12/2026 14:28",
    "estado": {
     "tipo": "ok",
     "texto": "Al día"
