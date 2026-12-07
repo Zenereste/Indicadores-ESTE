@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-07",
- "generado": "2026-12-07T09:14+01:00",
+ "generado": "2026-12-07T09:24+01:00",
  "cuadros": [
   {
    "id": "cierre",
@@ -23,7 +23,7 @@
   {
    "id": "deepomatic",
    "titulo": "Deepomatic",
-   "datos_hasta": "05/12/2026",
+   "datos_hasta": "06/12/2026",
    "estado": {
     "tipo": "ok",
     "texto": "Al día"
