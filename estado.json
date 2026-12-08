@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-08",
- "generado": "2026-12-08T08:04+01:00",
+ "generado": "2026-12-08T08:34+01:00",
  "cuadros": [
   {
    "id": "cierre",
@@ -14,7 +14,7 @@
   {
    "id": "cierre-acumulado",
    "titulo": "Cierre acumulado",
-   "datos_hasta": "04/12/2026",
+   "datos_hasta": "07/12/2026",
    "estado": {
     "tipo": "ok",
     "texto": "Al día"
@@ -95,7 +95,7 @@
   {
    "id": "accesos",
    "titulo": "Accesos a la web",
-   "datos_hasta": "07/12/2026",
+   "datos_hasta": "08/12/2026",
    "estado": {
     "tipo": "ok",
     "texto": "Solo lo ves tú"
