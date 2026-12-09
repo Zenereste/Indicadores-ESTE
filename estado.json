@@ -1,14 +1,14 @@
 {
- "dia": "2026-12-08",
- "generado": "2026-12-08T08:34+01:00",
+ "dia": "2026-12-09",
+ "generado": "2026-12-09T08:24+01:00",
  "cuadros": [
   {
    "id": "cierre",
    "titulo": "Cierre diario",
-   "datos_hasta": "08/12/2026 08:03",
+   "datos_hasta": "hoy aún sin descarga de ZIM",
    "estado": {
-    "tipo": "ok",
-    "texto": "Al día"
+    "tipo": "sin",
+    "texto": "Sin datos"
    }
   },
   {
@@ -44,7 +44,7 @@
    "datos_hasta": "01/12/2026",
    "estado": {
     "tipo": "aviso",
-    "texto": "Sin datos nuevos desde hace 7 días"
+    "texto": "Sin datos nuevos desde hace 8 días"
    }
   },
   {
