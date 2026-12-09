@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-09",
- "generado": "2026-12-09T08:45+01:00",
+ "generado": "2026-12-09T09:09+01:00",
  "cuadros": [
   {
    "id": "cierre",
@@ -68,10 +68,10 @@
   {
    "id": "confirmacion",
    "titulo": "Confirmación de órdenes",
-   "datos_hasta": "órdenes del 01/12/2026 · envío 08:34",
+   "datos_hasta": "órdenes del 11/12/2026 · envío 09:05",
    "estado": {
-    "tipo": "aviso",
-    "texto": "Sin envíos desde las órdenes del 01/12/2026"
+    "tipo": "ok",
+    "texto": "Al día"
    }
   },
   {
@@ -95,7 +95,7 @@
   {
    "id": "accesos",
    "titulo": "Accesos a la web",
-   "datos_hasta": "08/12/2026",
+   "datos_hasta": "09/12/2026",
    "estado": {
     "tipo": "ok",
     "texto": "Solo lo ves tú"
