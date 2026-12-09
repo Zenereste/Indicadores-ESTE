@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-09",
- "generado": "2026-12-09T11:24+01:00",
+ "generado": "2026-12-09T11:49+01:00",
  "cuadros": [
   {
    "id": "cierre",
@@ -86,7 +86,7 @@
   {
    "id": "asistencia",
    "titulo": "Asistencia",
-   "datos_hasta": "07/12/2026",
+   "datos_hasta": "09/12/2026",
    "estado": {
     "tipo": "ok",
     "texto": "Al día"
