@@ -1,14 +1,14 @@
 {
  "dia": "2026-12-09",
- "generado": "2026-12-09T09:09+01:00",
+ "generado": "2026-12-09T09:21+01:00",
  "cuadros": [
   {
    "id": "cierre",
    "titulo": "Cierre diario",
-   "datos_hasta": "hoy aún sin descarga de ZIM",
+   "datos_hasta": "09/12/2026 09:14",
    "estado": {
-    "tipo": "sin",
-    "texto": "Sin datos"
+    "tipo": "ok",
+    "texto": "Al día"
    }
   },
   {
@@ -23,7 +23,7 @@
   {
    "id": "deepomatic",
    "titulo": "Deepomatic",
-   "datos_hasta": "06/12/2026",
+   "datos_hasta": "08/12/2026",
    "estado": {
     "tipo": "ok",
     "texto": "Al día"
