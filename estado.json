@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-10",
- "generado": "2026-12-10T12:25+01:00",
+ "generado": "2026-12-10T13:09+01:00",
  "cuadros": [
   {
    "id": "cierre",
@@ -41,10 +41,10 @@
   {
    "id": "puntos",
    "titulo": "Puntos y desplazamientos por técnico",
-   "datos_hasta": "08/12/2026",
+   "datos_hasta": "09/12/2026",
    "estado": {
-    "tipo": "aviso",
-    "texto": "Sin datos nuevos desde hace 2 días"
+    "tipo": "ok",
+    "texto": "Al día"
    }
   },
   {
