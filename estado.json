@@ -1,14 +1,14 @@
 {
  "dia": "2026-12-10",
- "generado": "2026-12-10T09:16+01:00",
+ "generado": "2026-12-10T09:19+01:00",
  "cuadros": [
   {
    "id": "cierre",
    "titulo": "Cierre diario",
-   "datos_hasta": "hoy aún sin descarga de ZIM",
+   "datos_hasta": "10/12/2026 09:18",
    "estado": {
-    "tipo": "sin",
-    "texto": "Sin datos"
+    "tipo": "ok",
+    "texto": "Al día"
    }
   },
   {
@@ -95,7 +95,7 @@
   {
    "id": "accesos",
    "titulo": "Accesos a la web",
-   "datos_hasta": "09/12/2026",
+   "datos_hasta": "10/12/2026",
    "estado": {
     "tipo": "ok",
     "texto": "Solo lo ves tú"
